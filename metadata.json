@@ -1,0 +1,6 @@
+{
+  "name": "Meeting Recorder",
+  "description": "Record, manage, and add notes to your meeting audio recordings with waveform visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
